@@ -1,16 +1,42 @@
-## Hi there 👋
+# Hi, I'm Matthew Proctor 👋
 
-<!--
-**Maproc505/Maproc505** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm an Applied Mathematical Sciences student with a Computer Science emphasis at the University of California, Merced.
 
-Here are some ideas to get you started:
+I'm interested in software engineering, game development, data analytics, and algorithm design.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Education
+
+- University of California, Merced
+- B.S. Applied Mathematical Sciences
+- Computer Science Emphasis
+- Expected Graduation: May 2028
+
+## Technical Skills
+
+![C](https://img.shields.io/badge/C-00599C?style=flat&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat)
+![MIPS](https://img.shields.io/badge/MIPS-Assembly-555555)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite&logoColor=white)
+
+## Selected Projects
+
+| Project | Language | Concepts |
+|---|---|---|
+| Word Search Solver | C | Recursion, backtracking, memory management |
+| Score Processing and Analysis | MIPS Assembly | Sorting, recursion, stack management |
+
+## Currently Learning
+
+- Algorithms and data structures
+- Software development
+- Applied mathematics
+
+## Career Interests
+
+- Software Engineering
+- Game Development
+- Data Analytics
+
+Open to internship opportunities.
